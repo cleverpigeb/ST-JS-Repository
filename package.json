@@ -71,7 +71,10 @@
     "vue-eslint-parser": "^10.5.1",
     "vue-loader": "^17.4.2",
     "vue-style-loader": "^4.1.3",
+<<<<<<< HEAD
     "vue-tsc": "3.3.11",
+=======
+>>>>>>> 92a4eeb8c92456f26ed4e78221ed528d5501dd61
     "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
     "webpack-obfuscator": "^3.7.0",
@@ -106,5 +109,19 @@
     "vue3-pixi": "1.0.1",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
+<<<<<<< HEAD
+=======
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "@tailwindcss/oxide",
+      "electron",
+      "esbuild",
+      "javascript-obfuscator",
+      "unrs-resolver",
+      "vue-demi"
+    ]
+>>>>>>> 92a4eeb8c92456f26ed4e78221ed528d5501dd61
   }
 }
