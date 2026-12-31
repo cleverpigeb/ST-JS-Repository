@@ -267,9 +267,12 @@ importers:
       vue-style-loader:
         specifier: ^4.1.3
         version: 4.1.3
+<<<<<<< HEAD
       vue-tsc:
         specifier: 3.3.11
         version: 3.3.11(typescript@6.0.3)
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
       webpack:
         specifier: ^5.114.5
         version: 5.114.5(postcss@8.5.35)(webpack-cli@7.3.4)
@@ -959,6 +962,7 @@ packages:
     resolution: {integrity: sha512-WaxtP1mzQ02U7ltq3U/8HGZw7Aj4rfw/ecgLK5OD8oUv0qzqCYEs8aLWjSR75TO6vlFSQ92zGp4IB8KF3DsIBA==}
     engines: {node: '>= 22'}
 
+<<<<<<< HEAD
   '@volar/language-core@2.4.28':
     resolution: {integrity: sha512-w4qhIJ8ZSitgLAkVay6AbcnC7gP3glYM3fYwKV3srj8m494E3xtrCv6E+bWviiK/8hs6e6t1ij1s2Endql7vzQ==}
 
@@ -968,6 +972,8 @@ packages:
   '@volar/typescript@2.4.28':
     resolution: {integrity: sha512-Ja6yvWrbis2QtN4ClAKreeUZPVYMARDYZl9LMEv1iQ1QdepB6wn0jTRxA9MftYmYa4DQ4k/DaSZpFPUfxl8giw==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   '@vue/compiler-core@3.5.48':
     resolution: {integrity: sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==}
 
@@ -998,9 +1004,12 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
+<<<<<<< HEAD
   '@vue/language-core@3.3.11':
     resolution: {integrity: sha512-QJmpliwAVpC/OxubIByPAhNzsQPRc8/gxlN2qnVzVfIMjMDz/9RnXRFoetjz5yEgXVXyp4LqhXq3V53PjmNzFw==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
 
@@ -1199,9 +1208,12 @@ packages:
   ajv@8.21.0:
     resolution: {integrity: sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==}
 
+<<<<<<< HEAD
   alien-signals@3.2.1:
     resolution: {integrity: sha512-I8FjmltrfnDFoZedi5CG8DghVYNhzb/Ijluz7tCSJH0xpd0484Kowhbb1XDYOxfJpU1p5wnM2X54dA+IfGyD1g==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   amdefine@1.0.1:
     resolution: {integrity: sha512-S2Hw0TtNkMJhIabBwIojKL9YHO5T0n5eNqWJ7Lrlel/zDbftQpxpapi8tZs3X1HWa+u+QeydGmzzNU0m09+Rcg==}
     engines: {node: '>=0.4.2'}
@@ -2955,9 +2967,12 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
+<<<<<<< HEAD
   muggle-string@0.4.1:
     resolution: {integrity: sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   multi-stage-sourcemap@0.3.1:
     resolution: {integrity: sha512-UiTLYjqeIoVnJHyWGskwMKIhtZKK9uXUjSTWuwatarrc0d2H/6MAVFdwvEA/aKOHamIn7z4tfvxjz+FYucFpNQ==}
 
@@ -3103,9 +3118,12 @@ packages:
   pascal-case@3.1.2:
     resolution: {integrity: sha512-uWlGT3YSnK9x3BQJaOdcZwrnV6hPpd8jFH1/ucpiLRPh/2zCVJKS19E4GvYHvaCcACn3foXZ0cLB9Wrx1KGe5g==}
 
+<<<<<<< HEAD
   path-browserify@1.0.1:
     resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   path-exists@4.0.0:
     resolution: {integrity: sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==}
     engines: {node: '>=8'}
@@ -4006,9 +4024,12 @@ packages:
   vfile@6.0.4:
     resolution: {integrity: sha512-bNnhcuoou15B37zccgE6qQcJBYx2mD0MRz7znHDXF7OjBMwPN3Gk5O2o3l8qMDK+7ZzjqbUme53dwhNIUklcBw==}
 
+<<<<<<< HEAD
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   vue-demi@0.14.10:
     resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
     engines: {node: '>=12'}
@@ -4067,12 +4088,15 @@ packages:
   vue-style-loader@4.1.3:
     resolution: {integrity: sha512-sFuh0xfbtpRlKfm39ss/ikqs9AbKCoXZBpHeVZ8Tx650o0k0q/YCM7FRvigtxpACezfq6af+a7JeqVTWvncqDg==}
 
+<<<<<<< HEAD
   vue-tsc@3.3.11:
     resolution: {integrity: sha512-gOb0B9rtU2+f1dszwPqSH5kAieIF9ReeLhD3kSRNHv5WZZUQz/JdVXW0RTdqhNTMlQkqKzrTTviqKr/4FYZraQ==}
     hasBin: true
     peerDependencies:
       typescript: '>=5.0.0'
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   vue-word-highlighter@1.2.6:
     resolution: {integrity: sha512-XkKY3/gNg0aMkzaCxYgHrldun2yxlAofiCS5jvZfq066Hk7uRvQudK5ZgkfJO3wB8qVrya5EbdDEajsRd4i5Dg==}
     peerDependencies:
@@ -4869,6 +4893,7 @@ snapshots:
       '@vercel/cli-config': 0.6.6
       '@vercel/cli-exec': 2.0.4
 
+<<<<<<< HEAD
   '@volar/language-core@2.4.28':
     dependencies:
       '@volar/source-map': 2.4.28
@@ -4881,6 +4906,8 @@ snapshots:
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   '@vue/compiler-core@3.5.48':
     dependencies:
       '@babel/parser': 7.29.21
@@ -4942,6 +4969,7 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
+<<<<<<< HEAD
   '@vue/language-core@3.3.11':
     dependencies:
       '@volar/language-core': 2.4.28
@@ -4952,6 +4980,8 @@ snapshots:
       path-browserify: 1.0.1
       picomatch: 4.0.7
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   '@vue/reactivity@3.5.48':
     dependencies:
       '@vue/shared': 3.5.48
@@ -5161,8 +5191,11 @@ snapshots:
       json-schema-traverse: 1.1.0
       require-from-string: 2.0.2
 
+<<<<<<< HEAD
   alien-signals@3.2.1: {}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   amdefine@1.0.1: {}
 
   ansi-regex@5.0.1: {}
@@ -7121,8 +7154,11 @@ snapshots:
 
   ms@2.1.3: {}
 
+<<<<<<< HEAD
   muggle-string@0.4.1: {}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   multi-stage-sourcemap@0.3.1:
     dependencies:
       source-map: 0.1.43
@@ -7287,8 +7323,11 @@ snapshots:
       no-case: 3.0.4
       tslib: 2.9.1
 
+<<<<<<< HEAD
   path-browserify@1.0.1: {}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   path-exists@4.0.0: {}
 
   path-key@3.1.1: {}
@@ -8245,8 +8284,11 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
+<<<<<<< HEAD
   vscode-uri@3.2.0: {}
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   vue-demi@0.14.10(vue@3.5.48(typescript@6.0.3)):
     dependencies:
       vue: 3.5.48(typescript@6.0.3)
@@ -8309,12 +8351,15 @@ snapshots:
       hash-sum: 1.0.2
       loader-utils: 1.4.2
 
+<<<<<<< HEAD
   vue-tsc@3.3.11(typescript@6.0.3):
     dependencies:
       '@volar/typescript': 2.4.28
       '@vue/language-core': 3.3.11
       typescript: 6.0.3
 
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   vue-word-highlighter@1.2.6(vue@3.5.48(typescript@6.0.3)):
     dependencies:
       diacritics: 1.3.0
